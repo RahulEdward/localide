@@ -1,4 +1,4 @@
-import { type ShimIFrameMessage } from "@quests/shared/shim";
+import { type ShimIFrameMessage } from "@mybuilder/shared/shim";
 import { useCallback } from "react";
 
 interface ShimIframeActions {

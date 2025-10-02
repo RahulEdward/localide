@@ -7,9 +7,9 @@ export const logger = {
   debug: (...msg: any[]) => {
     if (import.meta.env.DEV) {
       // eslint-disable-next-line @typescript-eslint/no-unsafe-argument, no-console
-      console.debug("[quests]", ...msg);
+      console.debug("[mybuilder]", ...msg);
     }
   },
   // eslint-disable-next-line @typescript-eslint/no-confusing-void-expression, no-console, @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-argument
-  error: (...error: any[]) => console.error("[quests]", ...error),
+  error: (...error: any[]) => console.error("[mybuilder]", ...error),
 };

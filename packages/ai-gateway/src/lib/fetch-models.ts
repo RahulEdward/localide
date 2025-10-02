@@ -1,4 +1,4 @@
-import { type CaptureExceptionFunction } from "@quests/shared";
+import { type CaptureExceptionFunction } from "@mybuilder/shared";
 import { parallel } from "radashi";
 
 import { getProviderAdapter } from "../adapters/all";

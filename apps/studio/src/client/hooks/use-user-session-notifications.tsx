@@ -19,7 +19,7 @@ export function useUserSessionNotifications() {
   const router = useRouter();
 
   useEffect(() => {
-    if (!isFeatureEnabled("questsAccounts")) {
+    if (!isFeatureEnabled("mybuilderAccounts")) {
       return;
     }
 
@@ -36,7 +36,7 @@ export function useUserSessionNotifications() {
     }
 
     if (!hasAIProvider && !shownEnabledForAIMessages) {
-      if (isFeatureEnabled("questsAccounts")) {
+      if (isFeatureEnabled("mybuilderAccounts")) {
         toast.info("Sign in or add an API key to use AI features.", {
           action: {
             label: "Setup",

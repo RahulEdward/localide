@@ -1,5 +1,5 @@
 import { type LanguageModelV2 } from "@ai-sdk/provider";
-import { type AIGatewayModel } from "@quests/ai-gateway";
+import { type AIGatewayModel } from "@mybuilder/ai-gateway";
 
 import { type SessionMessage } from "../schemas/session/message";
 import { type AppSubdomain } from "../schemas/subdomains";

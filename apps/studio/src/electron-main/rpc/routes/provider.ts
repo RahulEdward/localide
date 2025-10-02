@@ -4,7 +4,7 @@ import {
   StoreAIProviderSchema,
 } from "@/shared/schemas/provider";
 import { call, eventIterator } from "@orpc/server";
-import { getProviderAdapter } from "@quests/ai-gateway";
+import { getProviderAdapter } from "@mybuilder/ai-gateway";
 import { ulid } from "ulid";
 import { z } from "zod";
 
@@ -92,7 +92,7 @@ const create = base
 
     const newProvider = {
       ...provider,
-      cacheIdentifier: `quests.dev-${crypto.randomUUID()}`,
+      cacheIdentifier: `mybuilder.dev-${crypto.randomUUID()}`,
       id: StoreAIProviderId.parse(ulid()),
     };
 

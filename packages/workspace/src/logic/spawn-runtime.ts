@@ -1,4 +1,4 @@
-import { envForProviders } from "@quests/ai-gateway";
+import { envForProviders } from "@mybuilder/ai-gateway";
 import { ExecaError, parseCommandString, type ResultPromise } from "execa";
 import { type NormalizedPackageJson, readPackage } from "read-pkg";
 import {
@@ -254,7 +254,7 @@ export const spawnRuntimeLogic = fromCallback<
         env: {
           ...providerEnv,
           NO_COLOR: "1", // Disable color to avoid ANSI escape codes in logs
-          QUESTS_INSIDE_STUDIO: "true", // Used by apps to detect if they are running inside Studio
+          MYBUILDER_INSIDE_STUDIO: "true", // Used by apps to detect if they are running inside Studio
         },
         port,
       },

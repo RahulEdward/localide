@@ -10,7 +10,7 @@ import { cn } from "@/client/lib/utils";
 import { rpcClient, vanillaRpcClient } from "@/client/rpc/client";
 import { META_TAG_LUCIDE_ICON } from "@/shared/tabs";
 import { safe } from "@orpc/client";
-import { ProjectSubdomainSchema, StoreId } from "@quests/workspace/client";
+import { ProjectSubdomainSchema, StoreId } from "@mybuilder/workspace/client";
 import {
   CancelledError,
   keepPreviousData,

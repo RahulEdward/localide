@@ -79,8 +79,8 @@ export class StudioAppUpdater {
     autoUpdater.setFeedURL({
       channel: getChannel(),
       provider: "generic",
-      updaterCacheDirName: "quests-desktop-updater",
-      url: "https://releases.quests.dev",
+      updaterCacheDirName: "mybuilder-desktop-updater",
+      url: "https://releases.mybuilder.dev",
     });
 
     autoUpdater.on("update-available", (updateInfo) => {

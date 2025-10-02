@@ -1,6 +1,6 @@
 import { call, eventIterator } from "@orpc/server";
-import { AIGatewayModel } from "@quests/ai-gateway";
-import { mergeGenerators } from "@quests/shared/merge-generators";
+import { AIGatewayModel } from "@mybuilder/ai-gateway";
+import { mergeGenerators } from "@mybuilder/shared/merge-generators";
 import { z } from "zod";
 
 import { createAppConfig } from "../../../lib/app-config/create";
@@ -12,7 +12,7 @@ import { generateProjectTitleAndIcon } from "../../../lib/generate-project-title
 import { getApp, getProjects } from "../../../lib/get-apps";
 import { getWorkspaceAppForSubdomain } from "../../../lib/get-workspace-app-for-subdomain";
 import { setProjectState } from "../../../lib/project-state-store";
-import { updateQuestManifest } from "../../../lib/quest-manifest";
+import { updateMyBuilderManifest } from "../../../lib/quest-manifest";
 import { trashProject } from "../../../lib/trash-project";
 import { getWorkspaceServerURL } from "../../../logic/server/url";
 import { WorkspaceAppProjectSchema } from "../../../schemas/app";
@@ -319,7 +319,7 @@ const updateName = base
   .input(z.object({ newName: z.string(), subdomain: ProjectSubdomainSchema }))
   .output(z.void())
   .handler(async ({ context, input }) => {
-    await updateQuestManifest(input.subdomain, context.workspaceConfig, {
+    await updateMyBuilderManifest(input.subdomain, context.workspaceConfig, {
       name: input.newName,
     });
     publisher.publish("project.updated", {

@@ -1,10 +1,10 @@
 import { logger } from "@/electron-main/lib/electron-logger";
 import { RPCHandler } from "@orpc/server/message-port";
-import { fetchAISDKModel } from "@quests/ai-gateway";
+import { fetchAISDKModel } from "@mybuilder/ai-gateway";
 import {
   type WorkspaceActorRef,
   type WorkspaceConfig,
-} from "@quests/workspace/electron";
+} from "@mybuilder/workspace/electron";
 import { ipcMain } from "electron";
 import { EventEmitter } from "node:events";
 

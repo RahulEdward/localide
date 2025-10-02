@@ -1,5 +1,5 @@
-const features: Record<"questsAccounts", boolean> = {
-  questsAccounts: false,
+const features: Record<"mybuilderAccounts", boolean> = {
+  mybuilderAccounts: false,
 };
 
 type FeatureKey = keyof typeof features;

@@ -5,17 +5,17 @@ import { z } from "zod";
 import { REGISTRY_APPS_FOLDER } from "../constants";
 import { WorkspaceAppPreviewSchema } from "../schemas/app";
 import { AppDirSchema } from "../schemas/paths";
-import { QuestManifestSchema } from "../schemas/quest-manifest";
+import { MyBuilderManifestSchema } from "../schemas/quest-manifest";
 import { SubdomainPartSchema } from "../schemas/subdomain-part";
 import { PreviewSubdomainSchema } from "../schemas/subdomains";
 import { type WorkspaceConfig } from "../types";
 import { absolutePathJoin } from "./absolute-path-join";
 import { getWorkspaceAppForSubdomain } from "./get-workspace-app-for-subdomain";
-import { getQuestManifest } from "./quest-manifest";
+import { getMyBuilderManifest } from "./quest-manifest";
 
 export const RegistryAppDetailsSchema = z.object({
-  description: QuestManifestSchema.shape.description.optional(),
-  icon: QuestManifestSchema.shape.icon.optional(),
+  description: MyBuilderManifestSchema.shape.description.optional(),
+  icon: MyBuilderManifestSchema.shape.icon.optional(),
   preview: WorkspaceAppPreviewSchema,
   readme: z.string().optional(),
   screenshotPath: z.string().optional(),
@@ -58,14 +58,14 @@ export async function getRegistryAppDetails(
     );
 
     // Read all metadata in parallel for better performance
-    const [questsConfig, readme, screenshotPath] = await Promise.all([
-      getQuestManifest(parsedAppDir),
+    const [myBuilderConfig, readme, screenshotPath] = await Promise.all([
+      getMyBuilderManifest(parsedAppDir),
       readAppReadme(parsedAppDir),
       findAppScreenshot(parsedAppDir),
     ]);
 
-    const title = questsConfig?.name ?? folderName;
-    const description = questsConfig?.description;
+    const title = myBuilderConfig?.name ?? folderName;
+    const description = myBuilderConfig?.description;
 
     const preview = await getWorkspaceAppForSubdomain(
       previewSubdomain,
@@ -74,7 +74,7 @@ export async function getRegistryAppDetails(
 
     return {
       description,
-      icon: questsConfig?.icon,
+      icon: myBuilderConfig?.icon,
       preview,
       readme,
       screenshotPath,

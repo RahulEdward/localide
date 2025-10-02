@@ -3,8 +3,8 @@ import log from "electron-log";
 import path from "node:path";
 
 // Configure electron-log
-// In development: ~/Library/Logs/Quests/main.log
-// In production: ~/Library/Application Support/Quests/logs/main.log
+// In development: ~/Library/Logs/MyBuilder/main.log
+// In production: ~/Library/Application Support/MyBuilder/logs/main.log
 log.transports.file.resolvePathFn = () => {
   const isDev = process.env.NODE_ENV === "development";
   if (isDev) {
@@ -12,7 +12,7 @@ log.transports.file.resolvePathFn = () => {
       app.getPath("home"),
       "Library",
       "Logs",
-      "Quests",
+      "MyBuilder",
       "main.log",
     );
   }

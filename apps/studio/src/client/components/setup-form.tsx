@@ -2,7 +2,7 @@ import { SupportedProviders } from "@/client/components/supported-providers";
 import { Button } from "@/client/components/ui/button";
 import { cn } from "@/client/lib/utils";
 import { rpcClient, vanillaRpcClient } from "@/client/rpc/client";
-import { QuestsAnimatedLogo } from "@quests/components/animated-logo";
+
 import { useQuery } from "@tanstack/react-query";
 import { useNavigate } from "@tanstack/react-router";
 import { Check } from "lucide-react";
@@ -37,7 +37,9 @@ export function SetupForm({ onClose }: { onClose?: () => void }) {
                 <Check className="h-6 w-6 text-brand-foreground" />
               </div>
             ) : (
-              <QuestsAnimatedLogo size={64} />
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-muted">
+                <span className="text-2xl font-bold text-muted-foreground">MB</span>
+              </div>
             )}
           </div>
           <h1 className="text-3xl font-bold">
@@ -45,7 +47,7 @@ export function SetupForm({ onClose }: { onClose?: () => void }) {
           </h1>
           <p className="text-sm text-muted-foreground text-center max-w-md">
             {hasProvider
-              ? "You can now start creating with Quests."
+              ? "You can now start creating with MyBuilder."
               : "Add an AI provider to get started. API keys are encrypted and stored locally."}
           </p>
         </div>

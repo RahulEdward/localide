@@ -66,7 +66,7 @@ export function StudioSidebar({
   }, [projectsData?.projects, favorites]);
 
   const user = userResult.data;
-  const isAccountsEnabled = isFeatureEnabled("questsAccounts");
+  const isAccountsEnabled = isFeatureEnabled("mybuilderAccounts");
 
   const settingsItems = [
     {

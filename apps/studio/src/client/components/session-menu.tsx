@@ -1,4 +1,4 @@
-import { StoreId, type WorkspaceAppProject } from "@quests/workspace/client";
+import { StoreId, type WorkspaceAppProject } from "@mybuilder/workspace/client";
 import { skipToken, useMutation, useQuery } from "@tanstack/react-query";
 import { useNavigate, useSearch } from "@tanstack/react-router";
 import { Bug, History, MoreVertical, TrashIcon } from "lucide-react";

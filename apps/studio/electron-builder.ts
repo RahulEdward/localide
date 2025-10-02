@@ -11,19 +11,20 @@ if (process.env.CI !== "true") {
 }
 
 const publishConfig: PlatformSpecificBuildOptions["publish"] = {
-  bucket: "quests-releases",
+  bucket: "mybuilder-releases",
   // eslint-disable-next-line turbo/no-undeclared-env-vars
   endpoint: process.env.BUILDER_PUBLISH_S3_ENDPOINT,
   provider: "s3",
   region: "auto",
-  updaterCacheDirName: "quests-desktop-updater",
+  updaterCacheDirName: "mybuilder-desktop-updater",
 };
 
 /**
  * @see https://www.electron.build/#documentation
  */
 const config: Configuration = {
-  appId: "com.finalpoint.quests",
+  appId: "com.mybuilder.app",
+  forceCodeSigning: false,
   appImage: {
     artifactName: "${productName}-${os}-${version}-${arch}.${ext}",
   },
@@ -76,9 +77,9 @@ const config: Configuration = {
   linux: {
     artifactName: "${productName}-${os}-${version}-${arch}.${ext}",
     category: "Utility",
-    executableName: "quests",
+    executableName: "mybuilder",
     icon: "build/icons",
-    maintainer: "quests.dev",
+    maintainer: "mybuilder.dev",
     target: ["AppImage", "deb", "rpm", "tar.gz"],
   },
   mac: {
@@ -103,14 +104,10 @@ const config: Configuration = {
     shortcutName: "${productName}",
     uninstallDisplayName: "${productName}",
   },
-  productName: "Quests",
+  productName: "MyBuilder",
   publish: publishConfig,
   win: {
-    executableName: "quests",
-    signtoolOptions: {
-      publisherName: "Finalpoint, LLC",
-      sign: "scripts/win-cloud-hsm-sign.js",
-    },
+    executableName: "mybuilder",
     target: ["nsis"],
   },
 };

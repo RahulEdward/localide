@@ -1,5 +1,5 @@
-import { QuestsLogoIcon } from "@quests/components/logo";
-import { type IconName } from "@quests/shared/icons";
+import { MyBuilderLogoIcon } from "@mybuilder/components/logo";
+import { type IconName } from "@mybuilder/shared/icons";
 import {
   Activity,
   AlarmClock,
@@ -149,7 +149,7 @@ export const IconMap: Record<IconName, LucideIcon> = {
   pen: Pen,
   pencil: Pencil,
   phone: Phone,
-  quests: QuestsLogoIcon,
+  mybuilder: MyBuilderLogoIcon,
   scan: Scan,
   search: Search,
   settings: Settings,

@@ -2,7 +2,7 @@ import { Button } from "@/client/components/ui/button";
 import { Input } from "@/client/components/ui/input";
 import { useShimIFrame } from "@/client/hooks/use-shim-iframe";
 import { cn } from "@/client/lib/utils";
-import { type WorkspaceApp } from "@quests/workspace/client";
+import { type WorkspaceApp } from "@mybuilder/workspace/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { type atom, useAtomValue } from "jotai";
 import {

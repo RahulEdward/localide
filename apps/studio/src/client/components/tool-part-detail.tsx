@@ -1,4 +1,4 @@
-import { type SessionMessagePart } from "@quests/workspace/client";
+import { type SessionMessagePart } from "@mybuilder/workspace/client";
 
 import { cleanFilePath } from "../lib/file-utils";
 import { Badge } from "./ui/badge";

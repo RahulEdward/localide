@@ -5,7 +5,7 @@ import { createFileRoute, redirect } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/_auth/register")({
   beforeLoad: () => {
-    if (!isFeatureEnabled("questsAccounts")) {
+    if (!isFeatureEnabled("mybuilderAccounts")) {
       // eslint-disable-next-line @typescript-eslint/only-throw-error
       throw redirect({ to: "/" });
     }

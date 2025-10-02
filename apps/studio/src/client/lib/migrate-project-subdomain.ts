@@ -1,7 +1,7 @@
 import {
   type ProjectSubdomain,
   ProjectSubdomainSchema,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 
 export function migrateProjectSubdomain(subdomain: ProjectSubdomain) {
   // We used to prefix project subdomains with "project-"

@@ -1,4 +1,4 @@
-import { type WorkspaceServerURL } from "@quests/shared";
+import { type WorkspaceServerURL } from "@mybuilder/shared";
 import { detect } from "detect-port";
 
 import {

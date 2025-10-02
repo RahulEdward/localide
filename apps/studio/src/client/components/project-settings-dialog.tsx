@@ -7,8 +7,8 @@ import {
   type IconName,
   SELECTABLE_APP_ICONS,
   THEMES,
-} from "@quests/shared/icons";
-import { type ProjectSubdomain } from "@quests/workspace/client";
+} from "@mybuilder/shared/icons";
+import { type ProjectSubdomain } from "@mybuilder/workspace/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";

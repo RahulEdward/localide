@@ -1,4 +1,4 @@
-import { workspaceRouter } from "@quests/workspace/electron";
+import { workspaceRouter } from "@mybuilder/workspace/electron";
 
 import { api } from "./api";
 import { appState } from "./app-state";

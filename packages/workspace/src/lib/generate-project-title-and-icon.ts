@@ -1,15 +1,15 @@
-import { DEFAULT_THEME_GRADIENT, THEMES } from "@quests/shared/icons";
+import { DEFAULT_THEME_GRADIENT, THEMES } from "@mybuilder/shared/icons";
 import { type LanguageModel } from "ai";
 import { draw } from "radashi";
 import { type z } from "zod";
 
-import { type QuestManifest } from "../schemas/quest-manifest";
+import { type MyBuilderManifest } from "../schemas/quest-manifest";
 import { type SessionMessage } from "../schemas/session/message";
 import { type ProjectSubdomainSchema } from "../schemas/subdomains";
 import { type WorkspaceConfig } from "../types";
 import { generateProjectIcon } from "./generate-project-icon";
 import { generateProjectTitle } from "./generate-project-title";
-import { updateQuestManifest } from "./quest-manifest";
+import { updateMyBuilderManifest } from "./quest-manifest";
 
 export async function generateProjectTitleAndIcon({
   message,
@@ -35,7 +35,7 @@ export async function generateProjectTitleAndIcon({
     }),
   ]);
 
-  const updates: Partial<QuestManifest> = {};
+  const updates: Partial<MyBuilderManifest> = {};
 
   if (titleResult.status === "fulfilled" && titleResult.value.isOk()) {
     updates.name = titleResult.value.value;
@@ -50,7 +50,7 @@ export async function generateProjectTitleAndIcon({
   }
 
   if (Object.keys(updates).length > 0) {
-    await updateQuestManifest(projectSubdomain, workspaceConfig, updates);
+    await updateMyBuilderManifest(projectSubdomain, workspaceConfig, updates);
     onUpdate();
   }
 }

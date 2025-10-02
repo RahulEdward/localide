@@ -2,7 +2,7 @@ import {
   type ProjectSubdomain,
   ProjectSubdomainSchema,
   VersionSubdomainSchema,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 import { useQuery } from "@tanstack/react-query";
 import ColorHash from "color-hash";
 import { useMemo } from "react";

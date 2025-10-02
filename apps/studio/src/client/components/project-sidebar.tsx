@@ -1,6 +1,6 @@
-import { type AIGatewayModel } from "@quests/ai-gateway";
-import { type WorkspaceAppProject } from "@quests/workspace/client";
-import { StoreId } from "@quests/workspace/client";
+import { type AIGatewayModel } from "@mybuilder/ai-gateway";
+import { type WorkspaceAppProject } from "@mybuilder/workspace/client";
+import { StoreId } from "@mybuilder/workspace/client";
 import { useMutation } from "@tanstack/react-query";
 import { useNavigate, useSearch } from "@tanstack/react-router";
 import { ChevronDown, Plus } from "lucide-react";

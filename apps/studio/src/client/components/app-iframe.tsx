@@ -1,5 +1,5 @@
-import { ShimIFrameOutMessageSchema } from "@quests/shared/shim";
-import { type WorkspaceApp } from "@quests/workspace/client";
+import { ShimIFrameOutMessageSchema } from "@mybuilder/shared/shim";
+import { type WorkspaceApp } from "@mybuilder/workspace/client";
 import { useMutation } from "@tanstack/react-query";
 import { type atom, useSetAtom } from "jotai";
 import { Circle, Loader2, Square, XIcon } from "lucide-react";

@@ -4,12 +4,12 @@ import {
 } from "@/electron-main/constants";
 import { logger } from "@/electron-main/lib/electron-logger";
 import { is } from "@electron-toolkit/utils";
-import { aiGatewayApp, type AIGatewayProvider } from "@quests/ai-gateway";
+import { aiGatewayApp, type AIGatewayProvider } from "@mybuilder/ai-gateway";
 import {
   WORKSPACE_FOLDER,
   workspaceMachine,
   workspacePublisher,
-} from "@quests/workspace/electron";
+} from "@mybuilder/workspace/electron";
 import { app, shell } from "electron";
 import { execa, parseCommandString } from "execa";
 import { err, ok } from "neverthrow";

@@ -127,7 +127,7 @@ export const agentMachine = setup({
           metadata: {
             createdAt: now,
             finishReason: "max-steps",
-            modelId: "quests-synthetic",
+            modelId: "mybuilder-synthetic",
             providerId: "system",
             sessionId: input.sessionId,
             synthetic: true,

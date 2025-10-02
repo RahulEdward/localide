@@ -3,7 +3,7 @@ import { call, eventIterator } from "@orpc/server";
 import {
   AIGatewayModel,
   fetchModelResultsForProviders,
-} from "@quests/ai-gateway";
+} from "@mybuilder/ai-gateway";
 import { z } from "zod";
 
 import { publisher } from "../publisher";

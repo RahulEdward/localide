@@ -1,4 +1,4 @@
-import { type SyntheticModelId } from "@quests/shared";
+import { type SyntheticModelId } from "@mybuilder/shared";
 import {
   convertToModelMessages,
   type ModelMessage,

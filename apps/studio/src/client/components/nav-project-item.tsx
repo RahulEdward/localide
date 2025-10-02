@@ -19,7 +19,7 @@ import { rpcClient } from "@/client/rpc/client";
 import {
   type ProjectSubdomain,
   type WorkspaceAppProject,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import {
   ArrowUpRight,

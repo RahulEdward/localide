@@ -143,7 +143,7 @@ export function createHelpMenu(): MenuItemConstructorOptions {
     submenu: [
       {
         click: () => {
-          void shell.openExternal("https://quests.dev");
+          void shell.openExternal("https://mybuilder.dev");
         },
         label: "Learn More",
       },

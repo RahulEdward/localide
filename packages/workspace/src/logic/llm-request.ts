@@ -1,6 +1,6 @@
 import type { LanguageModel, ToolSet } from "ai";
 
-import { providerOptionsForModel } from "@quests/ai-gateway";
+import { providerOptionsForModel } from "@mybuilder/ai-gateway";
 import {
   APICallError,
   InvalidToolInputError,

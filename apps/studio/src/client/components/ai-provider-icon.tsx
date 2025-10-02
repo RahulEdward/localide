@@ -1,4 +1,4 @@
-import { type AIGatewayProvider } from "@quests/ai-gateway";
+import { type AIGatewayProvider } from "@mybuilder/ai-gateway";
 
 import {
   Anthropic,

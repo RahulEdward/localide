@@ -16,8 +16,8 @@ import {
   GITHUB_ORG,
   REGISTRY_REPO_NAME,
   REGISTRY_REPO_URL,
-} from "@quests/shared";
-import { StoreId } from "@quests/workspace/client";
+} from "@mybuilder/shared";
+import { StoreId } from "@mybuilder/workspace/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { createFileRoute, notFound, useNavigate } from "@tanstack/react-router";
 import { useAtomValue } from "jotai";

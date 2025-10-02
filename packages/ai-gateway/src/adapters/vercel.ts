@@ -1,5 +1,5 @@
 import { createGateway } from "@ai-sdk/gateway";
-import { ATTRIBUTION_NAME, ATTRIBUTION_URL } from "@quests/shared";
+import { ATTRIBUTION_NAME, ATTRIBUTION_URL } from "@mybuilder/shared";
 import { Result } from "typescript-result";
 
 import { getCachedResult, setCachedResult } from "../lib/cache";

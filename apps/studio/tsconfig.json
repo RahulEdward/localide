@@ -1,5 +1,5 @@
 {
-  "extends": "@quests/typescript-config/app.json",
+  "extends": "@mybuilder/typescript-config/app.json",
   "compilerOptions": {
     "paths": {
       "@/*": ["./src/*"]

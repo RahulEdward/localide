@@ -1,11 +1,11 @@
-import { AppIconsSchema } from "@quests/shared/icons";
+import { AppIconsSchema } from "@mybuilder/shared/icons";
 import { z } from "zod";
 
 import {
-  getProjectQuestManifest,
-  updateQuestManifest,
+  getProjectMyBuilderManifest,
+  updateMyBuilderManifest,
 } from "../../../lib/quest-manifest";
-import { QuestManifestSchema } from "../../../schemas/quest-manifest";
+import { MyBuilderManifestSchema } from "../../../schemas/quest-manifest";
 import { ProjectSubdomainSchema } from "../../../schemas/subdomains";
 import { base } from "../../base";
 import { publisher } from "../../publisher";
@@ -24,7 +24,7 @@ const update = base
   )
   .output(z.void())
   .handler(async ({ context, input }) => {
-    await updateQuestManifest(input.subdomain, context.workspaceConfig, {
+    await updateMyBuilderManifest(input.subdomain, context.workspaceConfig, {
       description: input.description,
       icon: input.icon,
       name: input.name,
@@ -39,9 +39,9 @@ const update = base
 
 const bySubdomain = base
   .input(z.object({ subdomain: ProjectSubdomainSchema }))
-  .output(QuestManifestSchema.nullable())
+  .output(MyBuilderManifestSchema.nullable())
   .handler(async ({ context, input }) => {
-    const result = await getProjectQuestManifest(
+    const result = await getProjectMyBuilderManifest(
       input.subdomain,
       context.workspaceConfig,
     );

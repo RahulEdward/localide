@@ -1,5 +1,5 @@
 import { base } from "@/electron-main/rpc/base";
-import { DEFAULT_THEME_GRADIENT, THEMES } from "@quests/shared/icons";
+import { DEFAULT_THEME_GRADIENT, THEMES } from "@mybuilder/shared/icons";
 
 const randomTheme = base.handler(() => {
   const idx = Math.floor(Math.random() * THEMES.length);

@@ -1,4 +1,4 @@
-export function QuestsAnimatedLogo({ size = 16 }: { size?: number }) {
+export function MyBuilderAnimatedLogo({ size = 16 }: { size?: number }) {
   return (
     <svg
       className={`size-${size}`}

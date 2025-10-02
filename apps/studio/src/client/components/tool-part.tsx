@@ -1,7 +1,7 @@
 import {
   getToolNameByType,
   type SessionMessagePart,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 import { ChevronUp, TriangleAlert } from "lucide-react";
 import { useState } from "react";
 

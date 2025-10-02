@@ -1,4 +1,4 @@
-import { type AIGatewayModel } from "@quests/ai-gateway";
+import { type AIGatewayModel } from "@mybuilder/ai-gateway";
 import { atomWithStorage } from "jotai/utils";
 
 export const selectedModelURIAtom = atomWithStorage<

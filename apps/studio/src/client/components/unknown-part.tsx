@@ -1,4 +1,4 @@
-import { type SessionMessagePart } from "@quests/workspace/client";
+import { type SessionMessagePart } from "@mybuilder/workspace/client";
 import { ChevronUp, HelpCircle } from "lucide-react";
 import { useState } from "react";
 

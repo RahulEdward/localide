@@ -1,4 +1,4 @@
-import { envForProviders } from "@quests/ai-gateway";
+import { envForProviders } from "@mybuilder/ai-gateway";
 import { differenceInMinutes } from "date-fns";
 import { ok, Result } from "neverthrow";
 import { alphabetical } from "radashi";

@@ -1,6 +1,6 @@
 import { IconMap } from "@/client/components/app-icons";
 import { cn } from "@/client/lib/utils";
-import { type IconName } from "@quests/shared/icons";
+import { type IconName } from "@mybuilder/shared/icons";
 import { type LucideIcon } from "lucide-react";
 
 export const TabIcon = ({

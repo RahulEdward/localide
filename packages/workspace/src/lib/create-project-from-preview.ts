@@ -103,7 +103,7 @@ export async function createProjectFromPreview(
           metadata: {
             createdAt: new Date(),
             finishReason: "stop",
-            modelId: "quests-synthetic",
+            modelId: "mybuilder-synthetic",
             providerId: "system",
             sessionId,
             synthetic: true,

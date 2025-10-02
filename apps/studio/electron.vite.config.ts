@@ -43,7 +43,7 @@ export default defineConfig({
       validateProductionEnv,
       fixedTsConfigPaths,
       externalizeDepsPlugin({
-        exclude: ["@quests/workspace", "@quests/shared", "@quests/ai-gateway"],
+        exclude: ["@mybuilder/workspace", "@mybuilder/shared", "@mybuilder/ai-gateway"],
       }),
     ],
   },

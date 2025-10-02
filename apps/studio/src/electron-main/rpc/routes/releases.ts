@@ -1,5 +1,5 @@
 import { base } from "@/electron-main/rpc/base";
-import { APP_REPO_NAME, GITHUB_ORG } from "@quests/shared";
+import { APP_REPO_NAME, GITHUB_ORG } from "@mybuilder/shared";
 import { z } from "zod";
 
 import { cacheMiddleware } from "../middleware/cache";
@@ -46,7 +46,7 @@ const list = base
       const response = await fetch(apiUrl, {
         headers: {
           Accept: "application/vnd.github.v3+json",
-          "User-Agent": "Quests.dev",
+          "User-Agent": "MyBuilder.dev",
         },
       });
 

@@ -1,7 +1,7 @@
 import {
   type CaptureExceptionFunction,
   type WorkspaceServerURL,
-} from "@quests/shared";
+} from "@mybuilder/shared";
 import { Result } from "typescript-result";
 
 import { getProviderAdapter } from "../adapters/all";

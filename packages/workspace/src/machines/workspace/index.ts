@@ -1,9 +1,9 @@
 import { serve } from "@hono/node-server";
-import { type AIGatewayApp, type GetAIProviders } from "@quests/ai-gateway";
+import { type AIGatewayApp, type GetAIProviders } from "@mybuilder/ai-gateway";
 import {
   type CaptureEventFunction,
   type CaptureExceptionFunction,
-} from "@quests/shared";
+} from "@mybuilder/shared";
 import { type LanguageModel } from "ai";
 import path from "node:path";
 import invariant from "tiny-invariant";

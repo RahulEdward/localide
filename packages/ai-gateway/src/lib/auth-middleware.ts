@@ -9,12 +9,12 @@ export function createBearerAuthMiddleware(): MiddlewareHandler<AIGatewayEnv> {
     const expectedKey = getInternalKey();
 
     if (!authHeader?.startsWith("Bearer ")) {
-      return c.json({ error: "Missing Quests internal Bearer header" }, 401);
+      return c.json({ error: "Missing MyBuilder internal Bearer header" }, 401);
     }
 
     const token = authHeader.slice(7);
     if (token !== expectedKey) {
-      return c.json({ error: "Invalid Quests internal API key" }, 401);
+      return c.json({ error: "Invalid MyBuilder internal API key" }, 401);
     }
 
     await next();
@@ -31,13 +31,13 @@ export function createHeaderAuthMiddleware(
 
     if (!apiKeyHeader) {
       return c.json(
-        { error: `Missing Quests internal ${headerName} header` },
+        { error: `Missing MyBuilder internal ${headerName} header` },
         401,
       );
     }
 
     if (apiKeyHeader !== expectedKey) {
-      return c.json({ error: "Invalid Quests internal API key" }, 401);
+      return c.json({ error: "Invalid MyBuilder internal API key" }, 401);
     }
 
     await next();

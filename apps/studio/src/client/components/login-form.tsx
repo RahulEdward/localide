@@ -2,7 +2,7 @@ import { Button } from "@/client/components/ui/button";
 import { Input } from "@/client/components/ui/input";
 import { cn } from "@/client/lib/utils";
 import { rpcClient, vanillaRpcClient } from "@/client/rpc/client";
-import { QuestsAnimatedLogo } from "@quests/components/animated-logo";
+import { MyBuilderAnimatedLogo } from "@mybuilder/components/animated-logo";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { ArrowLeft, ArrowRight, CircleCheck, Loader2 } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -136,21 +136,21 @@ export function LoginForm({
         <div className="flex flex-col items-center gap-2">
           <a className="flex flex-col items-center gap-2 font-medium" href="#">
             <div className="mb-2 flex h-16 w-16 items-center justify-center rounded-md">
-              <QuestsAnimatedLogo size={64} />
+              <MyBuilderAnimatedLogo size={64} />
             </div>
-            <span className="sr-only">Quests</span>
+            <span className="sr-only">MyBuilder</span>
           </a>
           <h1 className="text-3xl font-bold mb-2">
-            {isSignUp ? "Sign up for Quests" : "Sign in to Quests"}
+            {isSignUp ? "Sign up for MyBuilder" : "Sign in to MyBuilder"}
           </h1>
           {errorCode && (
             <p className="text-sm text-muted-foreground text-center max-w-md">
               {errorCode === 401 ? (
                 <>
-                  You don&apos;t have access to Quests yet. Please join the{" "}
+                  You don&apos;t have access to MyBuilder yet. Please join the{" "}
                   <a
                     className="underline underline-offset-4 hover:text-primary"
-                    href="https://quests.dev/waitlist"
+                    href="https://mybuilder.dev/waitlist"
                     rel="noopener noreferrer"
                     target="_blank"
                   >
@@ -165,11 +165,11 @@ export function LoginForm({
           )}
           {isInviteStep && !errorCode && (
             <p className="text-sm text-muted-foreground text-center max-w-md">
-              Quests is currently in private beta. Paste your invite code below
+              MyBuilder is currently in private beta. Paste your invite code below
               or{" "}
               <a
                 className="underline underline-offset-4 hover:text-primary"
-                href="https://quests.dev"
+                href="https://mybuilder.dev"
                 rel="noopener noreferrer"
                 target="_blank"
               >
@@ -185,7 +185,7 @@ export function LoginForm({
           )}
           {isModalBlock && (
             <p className="text-sm text-muted-foreground text-center max-w-md">
-              You need to be signed in to use Quests AI features.
+              You need to be signed in to use MyBuilder AI features.
             </p>
           )}
         </div>
@@ -352,8 +352,8 @@ export function LoginForm({
 
       <div className="text-balance text-center text-xs text-muted-foreground [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-primary border-t border-border/50 pt-6">
         By clicking continue, you agree to our{" "}
-        <a href="https://quests.dev/terms-of-service">Terms of Service</a> and{" "}
-        <a href="https://quests.dev/privacy-policy">Privacy Policy</a>.
+        <a href="https://mybuilder.dev/terms-of-service">Terms of Service</a> and{" "}
+        <a href="https://mybuilder.dev/privacy-policy">Privacy Policy</a>.
       </div>
     </div>
   );

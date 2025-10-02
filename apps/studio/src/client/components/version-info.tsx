@@ -1,5 +1,5 @@
 import { cleanFilePath } from "@/client/lib/file-utils";
-import { type ProjectSubdomain } from "@quests/workspace/client";
+import { type ProjectSubdomain } from "@mybuilder/workspace/client";
 import { useQuery } from "@tanstack/react-query";
 import ColorHash from "color-hash";
 import { GitCommitVertical } from "lucide-react";

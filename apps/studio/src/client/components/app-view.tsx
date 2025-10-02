@@ -1,4 +1,4 @@
-import { type WorkspaceApp } from "@quests/workspace/client";
+import { type WorkspaceApp } from "@mybuilder/workspace/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { atom, useAtom, useSetAtom } from "jotai";
 import React, { useEffect, useMemo, useRef, useState } from "react";

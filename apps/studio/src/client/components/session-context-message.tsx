@@ -1,7 +1,7 @@
 import {
   type SessionMessage,
   type SessionMessagePart,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 import { memo } from "react";
 
 import { Markdown } from "./markdown";

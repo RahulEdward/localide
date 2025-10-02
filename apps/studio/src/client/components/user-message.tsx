@@ -1,5 +1,5 @@
 import { cn } from "@/client/lib/utils";
-import { type SessionMessagePart } from "@quests/workspace/client";
+import { type SessionMessagePart } from "@mybuilder/workspace/client";
 import { ChevronUp, Copy } from "lucide-react";
 import { memo, useState } from "react";
 import { toast } from "sonner";

@@ -1,4 +1,4 @@
-import { type CaptureExceptionFunction } from "@quests/shared";
+import { type CaptureExceptionFunction } from "@mybuilder/shared";
 import { Result } from "typescript-result";
 
 import { getProviderAdapter } from "../adapters/all";

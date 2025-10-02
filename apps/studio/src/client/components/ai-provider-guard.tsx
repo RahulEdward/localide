@@ -1,7 +1,7 @@
 import { SupportedProviders } from "@/client/components/supported-providers";
 import { Button } from "@/client/components/ui/button";
 import { rpcClient } from "@/client/rpc/client";
-import { QuestsAnimatedLogo } from "@quests/components/animated-logo";
+import { MyBuilderAnimatedLogo } from "@mybuilder/components/animated-logo";
 import { useMutation } from "@tanstack/react-query";
 
 export function AIProviderGuard({
@@ -27,7 +27,7 @@ export function AIProviderGuard({
     <div className="flex flex-col items-center gap-6">
       <div className="flex flex-col items-center gap-4">
         <div className="flex size-16 items-center justify-center rounded-md">
-          <QuestsAnimatedLogo size={64} />
+          <MyBuilderAnimatedLogo size={64} />
         </div>
         <h2 className="text-2xl font-bold text-center">
           Add an AI provider to continue

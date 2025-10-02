@@ -1,4 +1,4 @@
-import { AIGatewayModel } from "@quests/ai-gateway";
+import { AIGatewayModel } from "@mybuilder/ai-gateway";
 import fs from "node:fs/promises";
 import { z } from "zod";
 

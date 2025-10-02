@@ -12,7 +12,7 @@ import { Progress } from "@/client/components/ui/progress";
 import { isLinux } from "@/client/lib/utils";
 import { rpcClient, vanillaRpcClient } from "@/client/rpc/client";
 import { isFeatureEnabled } from "@/shared/features";
-import { QuestsLogoIcon } from "@quests/components/logo";
+import { MyBuilderLogoIcon } from "@mybuilder/components/logo";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { createFileRoute, useRouter } from "@tanstack/react-router";
 import { useAtom } from "jotai";
@@ -181,7 +181,7 @@ function About() {
         return (
           <Button
             onClick={() => {
-              window.open("https://quests.dev/download", "_blank");
+              window.open("https://mybuilder.dev/download", "_blank");
             }}
             variant="outline"
           >
@@ -253,9 +253,9 @@ function Account() {
       <div className="rounded-lg border bg-accent/30 p-4 shadow-sm">
         <div className="space-y-4">
           <div>
-            <h4 className="text-sm font-medium">Quests Account</h4>
+            <h4 className="text-sm font-medium">MyBuilder Account</h4>
             <p className="text-sm text-muted-foreground">
-              Your Quests account gives you access to AI models and credits.
+              Your MyBuilder account gives you access to AI models and credits.
             </p>
           </div>
           <UserInfoList />
@@ -300,7 +300,7 @@ function InterfaceAndTheme() {
 function SettingsGeneralPage() {
   return (
     <div className="space-y-4">
-      {isFeatureEnabled("questsAccounts") && <Account />}
+      {isFeatureEnabled("mybuilderAccounts") && <Account />}
       <InterfaceAndTheme />
       <About />
     </div>
@@ -332,9 +332,9 @@ function UserInfoList() {
           variant="secondary"
         >
           <div>
-            <QuestsLogoIcon />
+            <MyBuilderLogoIcon />
           </div>
-          Sign in to your Quests account
+          Sign in to your MyBuilder account
         </Button>
       </div>
     );

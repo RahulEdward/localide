@@ -7,12 +7,12 @@ import { pathExists } from "./path-exists";
 
 export async function getAppDirTimestamps(appDir: AppDir) {
   const privateDir = getAppPrivateDir(appDir);
-  const questManifestPath = absolutePathJoin(appDir, "quest-manifest.json");
+  const myBuilderManifestPath = absolutePathJoin(appDir, "mybuilder.json");
   const srcFolder = absolutePathJoin(appDir, "src");
   const paths = [
     privateDir, // Changes when agent changes
     srcFolder, // Changes when code changes
-    questManifestPath, // Changes when app name/icon changes
+    myBuilderManifestPath, // Changes when app name/icon changes
   ];
 
   for (const path of paths) {

@@ -10,7 +10,7 @@ import {
 import { Skeleton } from "@/client/components/ui/skeleton";
 import { rpcClient } from "@/client/rpc/client";
 import { META_TAG_LUCIDE_ICON } from "@/shared/tabs";
-import { RELEASE_NOTES_URL } from "@quests/shared";
+import { RELEASE_NOTES_URL } from "@mybuilder/shared";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 import { formatDistanceToNow } from "date-fns";
@@ -91,7 +91,7 @@ function RouteComponent() {
         <div>
           <h1 className="text-3xl font-bold">Release Notes</h1>
           <p className="text-muted-foreground mt-2">
-            Latest updates and changes to Quests
+            Latest updates and changes to MyBuilder
           </p>
         </div>
         <div className="flex flex-col items-end gap-1">

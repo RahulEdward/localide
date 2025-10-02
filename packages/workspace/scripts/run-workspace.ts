@@ -4,7 +4,7 @@ import {
   aiGatewayApp,
   type AIGatewayProvider,
   fetchAISDKModel,
-} from "@quests/ai-gateway";
+} from "@mybuilder/ai-gateway";
 import { execa, parseCommandString } from "execa";
 import { err, ok, type Result } from "neverthrow";
 import path from "node:path";
@@ -52,7 +52,7 @@ const actor = createActor(workspaceMachine, {
       console.error("captureException", args);
     },
     getAIProviders: () => {
-      const cacheIdentifier = "quests-run-workspace";
+      const cacheIdentifier = "mybuilder-run-workspace";
       const providers: AIGatewayProvider.Type[] = [
         {
           apiKey: "ollama",
@@ -61,41 +61,41 @@ const actor = createActor(workspaceMachine, {
         },
       ];
 
-      if (env.QUESTS_OPENAI_API_KEY) {
+      if (env.MYBUILDER_OPENAI_API_KEY) {
         providers.push({
-          apiKey: env.QUESTS_OPENAI_API_KEY,
+          apiKey: env.MYBUILDER_OPENAI_API_KEY,
           cacheIdentifier,
           type: "openai",
         });
       }
 
-      if (env.QUESTS_OPENROUTER_API_KEY) {
+      if (env.MYBUILDER_OPENROUTER_API_KEY) {
         providers.push({
-          apiKey: env.QUESTS_OPENROUTER_API_KEY,
+          apiKey: env.MYBUILDER_OPENROUTER_API_KEY,
           cacheIdentifier,
           type: "openrouter",
         });
       }
 
-      if (env.QUESTS_ANTHROPIC_API_KEY) {
+      if (env.MYBUILDER_ANTHROPIC_API_KEY) {
         providers.push({
-          apiKey: env.QUESTS_ANTHROPIC_API_KEY,
+          apiKey: env.MYBUILDER_ANTHROPIC_API_KEY,
           cacheIdentifier,
           type: "anthropic",
         });
       }
 
-      if (env.QUESTS_GOOGLE_API_KEY) {
+      if (env.MYBUILDER_GOOGLE_API_KEY) {
         providers.push({
-          apiKey: env.QUESTS_GOOGLE_API_KEY,
+          apiKey: env.MYBUILDER_GOOGLE_API_KEY,
           cacheIdentifier,
           type: "google",
         });
       }
 
-      if (env.QUESTS_AI_GATEWAY_API_KEY) {
+      if (env.MYBUILDER_AI_GATEWAY_API_KEY) {
         providers.push({
-          apiKey: env.QUESTS_AI_GATEWAY_API_KEY,
+          apiKey: env.MYBUILDER_AI_GATEWAY_API_KEY,
           cacheIdentifier,
           type: "vercel",
         });

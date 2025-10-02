@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { QuestManifestSchema } from "./quest-manifest";
+import { MyBuilderManifestSchema } from "./quest-manifest";
 import {
   PreviewSubdomainSchema,
   ProjectSubdomainSchema,
@@ -10,9 +10,9 @@ import {
 
 const WorkspaceAppBaseSchema = z.object({
   createdAt: z.date(),
-  description: QuestManifestSchema.shape.description.optional(),
+  description: MyBuilderManifestSchema.shape.description.optional(),
   folderName: z.string(),
-  icon: QuestManifestSchema.shape.icon.optional(),
+  icon: MyBuilderManifestSchema.shape.icon.optional(),
   title: z.string(),
   updatedAt: z.date(),
   urls: z.object({

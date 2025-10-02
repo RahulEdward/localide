@@ -1,7 +1,7 @@
 import { DiscoverAppsGrid } from "@/client/components/discover-apps-grid";
 import { vanillaRpcClient } from "@/client/rpc/client";
 import { META_TAG_LUCIDE_ICON } from "@/shared/tabs";
-import { QuestsAnimatedLogo } from "@quests/components/animated-logo";
+import { MyBuilderAnimatedLogo } from "@mybuilder/components/animated-logo";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/_app/discover/")({
@@ -34,7 +34,7 @@ function RouteComponent() {
         <div className="mx-auto max-w-7xl px-6 pt-20 pb-12 lg:px-8">
           <div className="text-center">
             <div className="mb-6 flex justify-center">
-              <QuestsAnimatedLogo size={48} />
+              <MyBuilderAnimatedLogo size={48} />
             </div>
             <h1 className="text-3xl font-bold tracking-tight sm:text-3xl lg:text-4xl">
               Discover

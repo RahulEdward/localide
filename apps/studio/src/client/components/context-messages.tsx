@@ -1,4 +1,4 @@
-import { type SessionMessage } from "@quests/workspace/client";
+import { type SessionMessage } from "@mybuilder/workspace/client";
 import { ChevronDown, Copy } from "lucide-react";
 import { memo, useMemo, useState } from "react";
 import { toast } from "sonner";
@@ -88,7 +88,7 @@ export const ContextMessages = memo(function ContextMessages({
             <div className="mb-3 pb-2 pr-4 border-b border-muted-foreground/20">
               <p className="text-xs italic text-muted-foreground">
                 Instructions given to the agent explaining how to work in
-                Quests.
+                MyBuilder.
               </p>
             </div>
             <div className="max-h-96 overflow-y-auto">

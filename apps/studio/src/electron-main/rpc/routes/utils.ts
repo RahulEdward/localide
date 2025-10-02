@@ -11,8 +11,8 @@ import {
   OpenAppInTypeSchema,
   SupportedEditorSchema,
 } from "@/shared/schemas/editors";
-import { ProjectSubdomainSchema } from "@quests/workspace/client";
-import { createAppConfig } from "@quests/workspace/electron";
+import { ProjectSubdomainSchema } from "@mybuilder/workspace/client";
+import { createAppConfig } from "@mybuilder/workspace/electron";
 import { clipboard, shell, webContents } from "electron";
 import { exec } from "node:child_process";
 import fs from "node:fs/promises";

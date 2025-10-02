@@ -4,7 +4,7 @@ import { InternalLink } from "@/client/components/internal-link";
 import { PromptInput } from "@/client/components/prompt-input";
 import { Button } from "@/client/components/ui/button";
 import { rpcClient, vanillaRpcClient } from "@/client/rpc/client";
-import { StoreId } from "@quests/workspace/client";
+import { StoreId } from "@mybuilder/workspace/client";
 import { useMutation } from "@tanstack/react-query";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useAtom } from "jotai";

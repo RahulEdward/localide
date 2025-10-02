@@ -1,4 +1,4 @@
-import { AIProviderTypeSchema } from "@quests/shared";
+import { AIProviderTypeSchema } from "@mybuilder/shared";
 import { Result } from "typescript-result";
 
 import { TypedError } from "./errors";

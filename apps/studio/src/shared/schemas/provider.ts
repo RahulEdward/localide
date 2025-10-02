@@ -1,4 +1,4 @@
-import { AIGatewayProvider } from "@quests/ai-gateway";
+import { AIGatewayProvider } from "@mybuilder/ai-gateway";
 import { z } from "zod";
 
 export const StoreAIProviderId = z.string().brand("AIProviderId");

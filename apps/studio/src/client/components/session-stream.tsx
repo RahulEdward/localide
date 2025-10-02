@@ -3,7 +3,7 @@ import {
   SessionMessagePart,
   type StoreId,
   type WorkspaceAppProject,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useNavigate, useSearch } from "@tanstack/react-router";
 import { AlertTriangle, Loader2 } from "lucide-react";

@@ -1,5 +1,5 @@
 import { type GatewayModelEntry } from "@ai-sdk/gateway";
-import { AIProviderTypeSchema } from "@quests/shared";
+import { AIProviderTypeSchema } from "@mybuilder/shared";
 import { z } from "zod";
 
 import { parseModelURI } from "../lib/parse-model-uri";

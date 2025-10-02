@@ -2,7 +2,7 @@ import { SmallAppIcon } from "@/client/components/app-icon";
 import { Button } from "@/client/components/ui/button";
 import { useTrashApp } from "@/client/hooks/use-trash-app";
 import { isWindows } from "@/client/lib/utils";
-import { type WorkspaceAppProject } from "@quests/workspace/client";
+import { type WorkspaceAppProject } from "@mybuilder/workspace/client";
 import { useQuery } from "@tanstack/react-query";
 import { GitCommitVertical, MessageSquare } from "lucide-react";
 import { toast } from "sonner";

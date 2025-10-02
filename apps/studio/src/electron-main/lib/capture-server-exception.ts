@@ -1,7 +1,7 @@
 import {
   type CaptureExceptionFunction,
   type ExceptionScope,
-} from "@quests/shared";
+} from "@mybuilder/shared";
 import { app } from "electron";
 
 import { publisher } from "../rpc/publisher";

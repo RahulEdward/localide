@@ -65,7 +65,9 @@ function messagePartToShorthand(part: SessionMessagePart.Type): string {
 
   switch (part.type) {
     case "data-gitCommit": {
-      const ref = ` ref="${part.data.ref}"`;
+      // Normalize paths to use forward slashes for consistency across platforms
+      const normalizedRef = part.data.ref.replace(/\\/g, '/');
+      const ref = ` ref="${normalizedRef}"`;
       return `<data-gitCommit${ref} />`;
     }
     case "file": {

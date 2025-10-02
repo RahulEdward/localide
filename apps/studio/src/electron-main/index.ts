@@ -14,7 +14,7 @@ import {
 } from "@/electron-main/windows/main";
 import { isFeatureEnabled } from "@/shared/features";
 import { is, optimizer } from "@electron-toolkit/utils";
-import { APP_PROTOCOL } from "@quests/shared";
+import { APP_PROTOCOL } from "@mybuilder/shared";
 import { app, BrowserWindow, nativeTheme, protocol } from "electron";
 import path from "node:path";
 
@@ -28,12 +28,12 @@ if (is.dev) {
   if (process.env.ELECTRON_USE_NEW_USER_FOLDER === "true") {
     suffix = ` (${Date.now().toString()})`;
   }
-  const DEV_APP_NAME = `Quests (Dev${suffix})`;
+  const DEV_APP_NAME = `MyBuilder (Dev${suffix})`;
   if (suffix) {
     logger.info(`Using user folder ${DEV_APP_NAME}`);
   }
 
-  // Sandbox userData during development to Quests/Quests (Dev)/*
+  // Sandbox userData during development to MyBuilder/MyBuilder (Dev)/*
   // Must be done as soon as possible because it's stateful
   app.setPath(
     "userData",
@@ -85,7 +85,7 @@ void app.whenReady().then(async () => {
 
   await createMainWindow();
 
-  if (isFeatureEnabled("questsAccounts")) {
+  if (isFeatureEnabled("mybuilderAccounts")) {
     void startAuthCallbackServer();
   }
 

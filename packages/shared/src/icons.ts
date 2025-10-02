@@ -1,7 +1,7 @@
 import { type IconName as LucideIconName } from "lucide-react/dynamic";
 import { z } from "zod";
 
-type CustomIconName = "quests";
+type CustomIconName = "mybuilder";
 
 export const SELECTABLE_APP_ICONS = [
   "library",
@@ -95,7 +95,7 @@ export const APP_ICONS = [
   "scan", // Removed, but for backwards compatibility
   "x", // Removed, but for backwards compatibility
   "square-dashed", // The default, but not selectable
-  "quests",
+  "mybuilder",
   "file-text",
 ] as const satisfies (CustomIconName | LucideIconName)[];
 

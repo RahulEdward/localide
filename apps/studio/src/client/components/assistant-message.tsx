@@ -1,4 +1,4 @@
-import { type SessionMessagePart } from "@quests/workspace/client";
+import { type SessionMessagePart } from "@mybuilder/workspace/client";
 import { memo } from "react";
 
 import { Markdown } from "./markdown";

@@ -1,4 +1,4 @@
-import { type WorkspaceServerURL } from "@quests/shared";
+import { type WorkspaceServerURL } from "@mybuilder/shared";
 
 import { getProviderAdapter } from "../adapters/all";
 import { DEFAULT_OPENAI_MODEL } from "../constants";

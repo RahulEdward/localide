@@ -4,7 +4,7 @@ import { TabIcon } from "@/client/components/tab-icon";
 import { cn } from "@/client/lib/utils";
 import { rpcClient } from "@/client/rpc/client";
 import { type Tab as TabData } from "@/shared/tabs";
-import { AppSubdomainSchema } from "@quests/workspace/client";
+import { AppSubdomainSchema } from "@mybuilder/workspace/client";
 import { skipToken, useQuery } from "@tanstack/react-query";
 import { motion, Reorder } from "framer-motion";
 import { X } from "lucide-react";

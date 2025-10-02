@@ -7,10 +7,10 @@ export const env = createEnv({
   emptyStringAsUndefined: true,
   runtimeEnv: process.env,
   server: {
-    QUESTS_AI_GATEWAY_API_KEY: z.string().optional(),
-    QUESTS_ANTHROPIC_API_KEY: z.string().optional(),
-    QUESTS_GOOGLE_API_KEY: z.string().optional(),
-    QUESTS_OPENAI_API_KEY: z.string().optional(),
-    QUESTS_OPENROUTER_API_KEY: z.string().optional(),
+    MYBUILDER_AI_GATEWAY_API_KEY: z.string().optional(),
+    MYBUILDER_ANTHROPIC_API_KEY: z.string().optional(),
+    MYBUILDER_GOOGLE_API_KEY: z.string().optional(),
+    MYBUILDER_OPENAI_API_KEY: z.string().optional(),
+    MYBUILDER_OPENROUTER_API_KEY: z.string().optional(),
   },
 });

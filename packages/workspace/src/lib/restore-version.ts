@@ -33,7 +33,7 @@ export async function restoreVersion({
       metadata: {
         createdAt: new Date(),
         finishReason: "stop",
-        modelId: "quests-synthetic",
+        modelId: "mybuilder-synthetic",
         providerId: "system",
         sessionId,
         synthetic: true,

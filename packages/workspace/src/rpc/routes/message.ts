@@ -1,6 +1,6 @@
 import { call, eventIterator } from "@orpc/server";
-import { AIGatewayModel } from "@quests/ai-gateway";
-import { mergeGenerators } from "@quests/shared/merge-generators";
+import { AIGatewayModel } from "@mybuilder/ai-gateway";
+import { mergeGenerators } from "@mybuilder/shared/merge-generators";
 import { z } from "zod";
 
 import { SessionMessage } from "../../client";

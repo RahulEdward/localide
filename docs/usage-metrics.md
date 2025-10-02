@@ -1,10 +1,10 @@
 # Anonymous Usage Metrics Collection
 
-Quests collects anonymous usage metrics to help improve the app and provide you with a better experience. This document explains what data is collected, why it is collected, and how you can control your participation.
+MyBuilder collects anonymous usage metrics to help improve the app and provide you with a better experience. This document explains what data is collected, why it is collected, and how you can control your participation.
 
 ## Why We Collect Usage Data
 
-**Our team uses anonymous metrics to understand how people use Quests and to prioritize improvements that matter most to our users.** For example, if we see that many users encounter errors with a specific AI model, we can focus our efforts on improving that integration.
+**Our team uses anonymous metrics to understand how people use MyBuilder and to prioritize improvements that matter most to our users.** For example, if we see that many users encounter errors with a specific AI model, we can focus our efforts on improving that integration.
 
 **The more users who participate in anonymous data collection, the better we can understand usage patterns, pain points, and errors.** This helps us make data-driven decisions about which features to build, which bugs to prioritize, and how to improve the overall user experience.
 
@@ -32,6 +32,6 @@ We collect anonymous usage statistics including:
 
 You can disable usage data collection at any time:
 
-1. Open Quests Settings
+1. Open MyBuilder Settings
 2. Navigate to the Advanced section
-3. Uncheck "Help Quests improve by submitting anonymous usage metrics"
+3. Uncheck "Help MyBuilder improve by submitting anonymous usage metrics"

@@ -1,14 +1,14 @@
 {
-  "name": "quests-monorepo",
+  "name": "mybuilder-monorepo",
   "version": "0.0.0",
-  "description": "The open-source app builder that builds and runs apps on your computer using any LLM.",
+  "description": "MyBuilder: An open-source AI App Builder",
   "repository": {
     "type": "git",
-    "url": "https://github.com/quests-org/quests"
+    "url": "https://github.com/mybuilder-org/mybuilder"
   },
   "author": {
-    "name": "Quests",
-    "email": "oss@quests.dev"
+    "name": "MyBuilder",
+    "email": "oss@mybuilder.dev"
   },
   "type": "module",
   "files": [],
@@ -24,7 +24,7 @@
     "check:types": "tsc --noEmit",
     "check:unused": "knip",
     "check:workspace": "pnpm run -r --parallel check",
-    "dev:studio": "turbo run dev --filter=@quests/studio --filter=@quests/shim-client --ui tui",
+    "dev:studio": "turbo run dev --filter=@mybuilder/studio --filter=@mybuilder/shim-client --ui tui",
     "fix:unused": "knip --fix",
     "format": "prettier --write \"**/*.{ts,tsx,md,json,css,mjs,js}\"",
     "lint:fix": "eslint . --fix",
@@ -44,8 +44,8 @@
     "turbo:test:ci": "turbo test:ci"
   },
   "devDependencies": {
-    "@quests/eslint-config": "workspace:*",
-    "@quests/typescript-config": "workspace:*",
+    "@mybuilder/eslint-config": "workspace:*",
+    "@mybuilder/typescript-config": "workspace:*",
     "@types/node": "22.16.0",
     "cross-env": "^10.0.0",
     "cspell": "^8.19.4",

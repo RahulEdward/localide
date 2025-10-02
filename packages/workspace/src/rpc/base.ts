@@ -2,7 +2,7 @@ import { type ErrorMap, type ORPCErrorConstructorMap, os } from "@orpc/server";
 import {
   type AIGatewayTypedError,
   type fetchAISDKModel,
-} from "@quests/ai-gateway";
+} from "@mybuilder/ai-gateway";
 
 import { type TypedError } from "../lib/errors";
 import { type WorkspaceActorRef } from "../machines/workspace";

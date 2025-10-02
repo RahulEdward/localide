@@ -14,7 +14,7 @@ import {
   type TabState,
 } from "@/shared/tabs";
 import { is } from "@electron-toolkit/utils";
-import { type IconName } from "@quests/shared/icons";
+import { type IconName } from "@mybuilder/shared/icons";
 import { type BaseWindow, Menu, shell, WebContentsView } from "electron";
 import { type LogFunctions } from "electron-log";
 import Store from "electron-store";

@@ -13,7 +13,7 @@ export const api = {
       })
       .handler(() => {
         return {
-          invitedEmail: "test@quests.dev",
+          invitedEmail: "test@mybuilder.dev",
           valid: false,
         };
       }),
@@ -26,9 +26,9 @@ export const api = {
   users: {
     getMe: os.handler(() => {
       return {
-        email: "mock@quests.dev",
+        email: "mock@mybuilder.dev",
         id: "1",
-        image: Math.random() > 0.5 ? "https://quests.dev/icon.png" : undefined,
+        image: Math.random() > 0.5 ? "https://mybuilder.dev/icon.png" : undefined,
         name: "Mock User",
       };
     }),

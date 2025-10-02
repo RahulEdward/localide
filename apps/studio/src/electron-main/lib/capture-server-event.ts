@@ -1,7 +1,7 @@
 import {
   type AnalyticsEvents,
   type CaptureEventFunction,
-} from "@quests/shared";
+} from "@mybuilder/shared";
 import { app } from "electron";
 
 import { getAppStateStore } from "../stores/app-state";

@@ -1,4 +1,4 @@
-import { DEFAULT_THEME_GRADIENT, THEMES } from "@quests/shared/icons";
+import { DEFAULT_THEME_GRADIENT, THEMES } from "@mybuilder/shared/icons";
 import { errAsync, ok, safeTry } from "neverthrow";
 import fs from "node:fs/promises";
 import { draw } from "radashi";
@@ -14,7 +14,7 @@ import { git } from "./git";
 import { GitCommands } from "./git/commands";
 import { pathExists } from "./path-exists";
 import { getProjectState, setProjectState } from "./project-state-store";
-import { getQuestManifest, updateQuestManifest } from "./quest-manifest";
+import { getMyBuilderManifest, updateMyBuilderManifest } from "./quest-manifest";
 
 interface DuplicateProjectOptions {
   keepHistory: boolean;
@@ -73,7 +73,7 @@ export async function duplicateProject(
       { signal },
     );
 
-    const sourceManifest = await getQuestManifest(sourceConfig.appDir);
+    const sourceManifest = await getMyBuilderManifest(sourceConfig.appDir);
     const sourceName = sourceManifest?.name || sourceConfig.subdomain;
     const duplicateName = `Copy of ${sourceName}`;
 
@@ -105,7 +105,7 @@ export async function duplicateProject(
       yield* git(GitCommands.init(), projectConfig.appDir, { signal });
     }
 
-    const existingManifest = await getQuestManifest(projectConfig.appDir);
+    const existingManifest = await getMyBuilderManifest(projectConfig.appDir);
     const currentTheme = existingManifest?.icon?.background;
 
     // Pick a random theme that's different from the current one
@@ -114,7 +114,7 @@ export async function duplicateProject(
       : THEMES;
     const randomTheme = draw(availableThemes) ?? DEFAULT_THEME_GRADIENT;
 
-    await updateQuestManifest(projectConfig.subdomain, workspaceConfig, {
+    await updateMyBuilderManifest(projectConfig.subdomain, workspaceConfig, {
       icon: {
         background: randomTheme,
         lucide: existingManifest?.icon?.lucide || "box",

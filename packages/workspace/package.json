@@ -1,15 +1,15 @@
 {
-  "name": "@quests/workspace",
+  "name": "@mybuilder/workspace",
   "version": "0.0.0",
   "private": true,
   "description": "Core AI agents, workflow logic, and workspace management",
   "repository": {
     "type": "git",
-    "url": "https://github.com/quests-org/quests"
+    "url": "https://github.com/mybuilder-org/mybuilder"
   },
   "author": {
-    "name": "Quests",
-    "email": "oss@quests.dev"
+    "name": "MyBuilder",
+    "email": "oss@mybuilder.dev"
   },
   "type": "module",
   "exports": {
@@ -32,8 +32,8 @@
   "dependencies": {
     "@hono/node-server": "^1.18.1",
     "@orpc/server": "catalog:",
-    "@quests/ai-gateway": "workspace:*",
-    "@quests/shared": "workspace:*",
+    "@mybuilder/ai-gateway": "workspace:*",
+    "@mybuilder/shared": "workspace:*",
     "@vscode/ripgrep": "^1.15.13",
     "ai": "catalog:",
     "date-fns": "^4.1.0",
@@ -57,8 +57,8 @@
   },
   "devDependencies": {
     "@ai-sdk/provider": "^2.0.0",
-    "@quests/eslint-config": "workspace:*",
-    "@quests/typescript-config": "workspace:*",
+    "@mybuilder/eslint-config": "workspace:*",
+    "@mybuilder/typescript-config": "workspace:*",
     "@t3-oss/env-core": "^0.13.8",
     "@types/mock-fs": "^4.13.4",
     "@types/node": "^22.16.0",

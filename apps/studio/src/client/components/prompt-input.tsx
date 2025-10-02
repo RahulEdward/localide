@@ -6,7 +6,7 @@ import {
   TextareaInner,
 } from "@/client/components/ui/textarea-container";
 import { cn } from "@/client/lib/utils";
-import { type AIGatewayModel } from "@quests/ai-gateway";
+import { type AIGatewayModel } from "@mybuilder/ai-gateway";
 import { useQuery } from "@tanstack/react-query";
 import { useAtom, useAtomValue } from "jotai";
 import { ArrowUp, Circle, Loader2, Square } from "lucide-react";

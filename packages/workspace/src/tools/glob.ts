@@ -21,7 +21,9 @@ export const Glob = createTool({
       },
     });
 
-    return ok({ files: alphabetical(files, (f) => f) });
+    // Normalize paths to use forward slashes for consistency across platforms
+    const normalizedFiles = files.map(file => file.replace(/\\/g, '/'));
+    return ok({ files: alphabetical(normalizedFiles, (f) => f) });
   },
   inputSchema: BaseInputSchema.extend({
     pattern: z

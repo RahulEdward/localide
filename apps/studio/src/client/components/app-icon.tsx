@@ -4,7 +4,7 @@ import {
   DEFAULT_LUCIDE_APP_ICON,
   DEFAULT_THEME_GRADIENT,
   type IconName,
-} from "@quests/shared/icons";
+} from "@mybuilder/shared/icons";
 
 export function AppIcon({
   background = DEFAULT_THEME_GRADIENT,

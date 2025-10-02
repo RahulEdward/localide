@@ -1,4 +1,4 @@
-import { ATTRIBUTION_NAME, ATTRIBUTION_URL } from "@quests/shared";
+import { ATTRIBUTION_NAME, ATTRIBUTION_URL } from "@mybuilder/shared";
 import { type Context } from "hono";
 import { proxy } from "hono/proxy";
 

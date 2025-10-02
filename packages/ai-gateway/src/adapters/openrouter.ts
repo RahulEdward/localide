@@ -1,5 +1,5 @@
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
-import { ATTRIBUTION_NAME, ATTRIBUTION_URL } from "@quests/shared";
+import { ATTRIBUTION_NAME, ATTRIBUTION_URL } from "@mybuilder/shared";
 import { Result } from "typescript-result";
 import { z } from "zod";
 

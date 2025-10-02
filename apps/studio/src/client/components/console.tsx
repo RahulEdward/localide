@@ -1,6 +1,6 @@
 import { cn } from "@/client/lib/utils";
-import { type ConsoleLogType } from "@quests/shared/shim";
-import { type AppSubdomain } from "@quests/workspace/client";
+import { type ConsoleLogType } from "@mybuilder/shared/shim";
+import { type AppSubdomain } from "@mybuilder/workspace/client";
 import { useSetAtom } from "jotai";
 import { ChevronDown, Copy, MessageSquare, Trash, X } from "lucide-react";
 import { useMemo, useState } from "react";

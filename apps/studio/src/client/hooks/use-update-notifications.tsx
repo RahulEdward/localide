@@ -113,7 +113,7 @@ export function useUpdateNotifications() {
             action: {
               label: "Download manually",
               onClick: () => {
-                window.open("https://quests.dev/download", "_blank");
+                window.open("https://mybuilder.dev/download", "_blank");
               },
             },
             closeButton: true,

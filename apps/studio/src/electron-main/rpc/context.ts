@@ -2,7 +2,7 @@ import {
   type WorkspaceActorRef,
   type WorkspaceConfig,
   type WorkspaceRPCContext,
-} from "@quests/workspace/electron";
+} from "@mybuilder/workspace/electron";
 
 import { type User } from "../api/types";
 import { type StudioAppUpdater } from "../lib/update";

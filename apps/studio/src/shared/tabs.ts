@@ -1,4 +1,4 @@
-import { type IconName } from "@quests/shared/icons";
+import { type IconName } from "@mybuilder/shared/icons";
 
 export interface Tab {
   background?: string;

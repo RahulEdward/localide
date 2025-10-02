@@ -2,7 +2,7 @@ import { type SharedV2ProviderOptions } from "@ai-sdk/provider";
 import {
   type CaptureExceptionFunction,
   type WorkspaceServerURL,
-} from "@quests/shared";
+} from "@mybuilder/shared";
 import { type LanguageModel } from "ai";
 import { type AsyncResult } from "typescript-result";
 

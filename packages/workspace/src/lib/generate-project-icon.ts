@@ -1,7 +1,7 @@
 import {
   SELECTABLE_APP_ICONS,
   SelectableAppIconsSchema,
-} from "@quests/shared/icons";
+} from "@mybuilder/shared/icons";
 import { generateText } from "ai";
 import { type LanguageModel } from "ai";
 import { ResultAsync } from "neverthrow";

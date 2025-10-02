@@ -1,5 +1,5 @@
-export const APP_PRIVATE_FOLDER = ".quests";
-export const QUEST_MANIFEST_FILE_NAME = "quests.json";
+export const APP_PRIVATE_FOLDER = ".mybuilder";
+export const QUEST_MANIFEST_FILE_NAME = "mybuilder.json";
 export const WORKSPACE_FOLDER = "workspace";
 export const PREVIEWS_FOLDER = "previews";
 export const PROJECTS_FOLDER = "projects";
@@ -20,6 +20,6 @@ export const APP_STATUSES = [
   "unknown",
 ] as const;
 
-export const GIT_AUTHOR = { email: "agent@quests.dev", name: "Quests Agent" };
-export const WEBSITE_URL = "https://quests.dev";
-export const APP_NAME = "Quests";
+export const GIT_AUTHOR = { email: "agent@mybuilder.dev", name: "MyBuilder Agent" };
+export const WEBSITE_URL = "https://mybuilder.dev";
+export const APP_NAME = "MyBuilder";

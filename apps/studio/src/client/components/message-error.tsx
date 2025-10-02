@@ -1,4 +1,4 @@
-import { type SessionMessage } from "@quests/workspace/client";
+import { type SessionMessage } from "@mybuilder/workspace/client";
 import { AlertTriangle, ChevronUp } from "lucide-react";
 import { useEffect, useState } from "react";
 

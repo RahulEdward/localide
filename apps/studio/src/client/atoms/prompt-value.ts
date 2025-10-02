@@ -1,4 +1,4 @@
-import { type AppSubdomain } from "@quests/workspace/client";
+import { type AppSubdomain } from "@mybuilder/workspace/client";
 import { atom } from "jotai";
 import { atomFamily, atomWithStorage } from "jotai/utils";
 

@@ -1,4 +1,4 @@
-import { ProjectSubdomainSchema } from "@quests/workspace/client";
+import { ProjectSubdomainSchema } from "@mybuilder/workspace/client";
 import { createFileRoute, redirect } from "@tanstack/react-router";
 
 // View route has been removed as of2025-09-10

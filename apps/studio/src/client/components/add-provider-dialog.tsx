@@ -19,7 +19,7 @@ import { cn } from "@/client/lib/utils";
 import { rpcClient, vanillaRpcClient } from "@/client/rpc/client";
 import { type ClientAIProvider } from "@/shared/schemas/provider";
 import { isDefinedError } from "@orpc/client";
-import { type AIGatewayProvider } from "@quests/ai-gateway";
+import { type AIGatewayProvider } from "@mybuilder/ai-gateway";
 import { useMutation } from "@tanstack/react-query";
 import { useAtom } from "jotai";
 import { AlertCircle, Award, ChefHat, ExternalLink } from "lucide-react";

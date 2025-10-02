@@ -5,7 +5,7 @@ import { rpcClient } from "@/client/rpc/client";
 import {
   type ProjectSubdomain,
   type WorkspaceAppProject,
-} from "@quests/workspace/client";
+} from "@mybuilder/workspace/client";
 import { useQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";

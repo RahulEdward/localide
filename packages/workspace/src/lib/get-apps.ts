@@ -38,7 +38,7 @@ import {
   isVersionSubdomain,
 } from "./is-app";
 import { projectSubdomainForSubdomain } from "./project-subdomain-for-subdomain";
-import { getQuestManifest } from "./quest-manifest";
+import { getMyBuilderManifest } from "./quest-manifest";
 import { urlsForSubdomain } from "./url-for-subdomain";
 
 // Type mapping for generic subdomain to workspace app type conversion
@@ -275,8 +275,8 @@ async function computeAppTitle(
   folderName: string,
 ): Promise<string> {
   try {
-    const questManifest = await getQuestManifest(appDir);
-    return questManifest?.name ?? folderName;
+    const myBuilderManifest = await getMyBuilderManifest(appDir);
+    return myBuilderManifest?.name ?? folderName;
   } catch {
     return folderName;
   }
@@ -305,13 +305,13 @@ async function workspaceApp({
     }
 
     const title = await computeAppTitle(appDir, rawFolderName);
-    const questsConfig = await getQuestManifest(appDir);
+    const myBuilderConfig = await getMyBuilderManifest(appDir);
 
     const projectApp: WorkspaceAppProject = {
       ...(await getAppDirTimestamps(appDir)),
-      description: questsConfig?.description,
+      description: myBuilderConfig?.description,
       folderName: rawFolderName,
-      icon: questsConfig?.icon,
+      icon: myBuilderConfig?.icon,
       subdomain: rawSubdomain.data,
       title,
       type: "project",

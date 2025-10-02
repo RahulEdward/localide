@@ -3,13 +3,13 @@ import { base } from "@/electron-main/rpc/base";
 import { publisher } from "@/electron-main/rpc/publisher";
 import { getFavoritesStore } from "@/electron-main/stores/favorites";
 import { call } from "@orpc/server";
-import { mergeGenerators } from "@quests/shared/merge-generators";
-import { ProjectSubdomainSchema } from "@quests/workspace/client";
+import { mergeGenerators } from "@mybuilder/shared/merge-generators";
+import { ProjectSubdomainSchema } from "@mybuilder/workspace/client";
 import {
   type ProjectSubdomain,
   workspacePublisher,
   workspaceRouter,
-} from "@quests/workspace/electron";
+} from "@mybuilder/workspace/electron";
 import { z } from "zod";
 
 const add = base

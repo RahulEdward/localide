@@ -1,4 +1,4 @@
-import { type AIGatewayModel } from "@quests/ai-gateway";
+import { type AIGatewayModel } from "@mybuilder/ai-gateway";
 
 import { getWorkspaceServerURL } from "../logic/server/url";
 import { type WorkspaceErrorMap, type WorkspaceRPCContext } from "../rpc/base";

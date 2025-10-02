@@ -1,4 +1,4 @@
-import { type ToolName } from "@quests/workspace/client";
+import { type ToolName } from "@mybuilder/workspace/client";
 import {
   Brain,
   Eye,

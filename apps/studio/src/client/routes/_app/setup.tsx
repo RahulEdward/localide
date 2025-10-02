@@ -12,10 +12,10 @@ export const Route = createFileRoute("/_app/setup")({
     return {
       meta: [
         {
-          title: "Welcome to Quests",
+          title: "Welcome to MyBuilder",
         },
         {
-          content: "quests",
+          content: "mybuilder",
           name: META_TAG_LUCIDE_ICON,
         },
       ],

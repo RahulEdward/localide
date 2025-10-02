@@ -996,7 +996,7 @@ describe("sessionMachine", () => {
           </assistant>
           <session-context code realRole="system" />
           <session-context code realRole="user" />
-          <assistant finishReason="max-steps" model="quests-synthetic" provider="system">
+          <assistant finishReason="max-steps" model="mybuilder-synthetic" provider="system">
             <text>Agent stopped due to maximum steps (2).</text>
           </assistant>
         </session>"

@@ -5,7 +5,7 @@ import { base } from "@/electron-main/rpc/base";
 import { getProvidersStore } from "@/electron-main/stores/providers";
 import { isFeatureEnabled } from "@/shared/features";
 import { call, safe } from "@orpc/server";
-import { mergeGenerators } from "@quests/shared/merge-generators";
+import { mergeGenerators } from "@mybuilder/shared/merge-generators";
 import { z } from "zod";
 
 import { publisher } from "../publisher";
@@ -26,7 +26,7 @@ const hasAIProvider = base.handler(() => {
   const providersStore = getProvidersStore();
   const providers = providersStore.get("providers");
   const hasProvider = providers.length > 0;
-  if (isFeatureEnabled("questsAccounts")) {
+  if (isFeatureEnabled("mybuilderAccounts")) {
     return hasToken() || hasProvider;
   }
   return hasProvider;

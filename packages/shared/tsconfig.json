@@ -1,4 +1,4 @@
 {
-  "extends": "@quests/typescript-config/no-react.json",
+  "extends": "@mybuilder/typescript-config/no-react.json",
   "include": ["src", "*.ts"]
 }

@@ -9,7 +9,7 @@ import { logger } from "@/electron-main/lib/electron-logger";
 import { publisher } from "@/electron-main/rpc/publisher";
 import { getSessionStore } from "@/electron-main/stores/session";
 import { serve } from "@hono/node-server";
-import { APP_PROTOCOL } from "@quests/shared";
+import { APP_PROTOCOL } from "@mybuilder/shared";
 import { detect } from "detect-port";
 import { app as electronApp } from "electron";
 import { Hono } from "hono";
@@ -162,7 +162,7 @@ function renderAuthPage({
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-        <title>Quests Sign-in</title>
+        <title>MyBuilder Sign-in</title>
       </head>
       <body class="dark:bg-stone-950 dark:text-white">
         <div
@@ -177,13 +177,13 @@ function renderAuthPage({
           </div>
           ${isUnauthorized
             ? html`<h1>
-                You don't have access to Quests yet. Please join the
-                <a class="underline" href="https://quests.dev">waitlist</a>.
+                You don't have access to MyBuilder yet. Please join the
+                <a class="underline" href="https://mybuilder.dev">waitlist</a>.
               </h1>`
             : isError
               ? html`<h1>There was an error signing in.</h1>`
               : html`<h2 class="text-xl text-center font-bold">
-                    You have successfully signed in to Quests. <br />You may now
+                    You have successfully signed in to MyBuilder. <br />You may now
                     close this window.
                   </h2>
                   <p>

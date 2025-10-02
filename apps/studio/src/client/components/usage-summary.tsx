@@ -1,6 +1,6 @@
 import { formatNumber } from "@/client/lib/format-number";
 import { formatDuration } from "@/client/lib/format-time";
-import { type SessionMessage } from "@quests/workspace/client";
+import { type SessionMessage } from "@mybuilder/workspace/client";
 import { ChevronDown } from "lucide-react";
 import { useMemo, useState } from "react";
 

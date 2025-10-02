@@ -15,7 +15,7 @@ import {
 } from "@/client/components/ui/popover";
 import { getProviderMetadata } from "@/client/lib/provider-metadata";
 import { cn } from "@/client/lib/utils";
-import { type AIGatewayModel } from "@quests/ai-gateway";
+import { type AIGatewayModel } from "@mybuilder/ai-gateway";
 import { AlertCircle, Check, ChevronDown, CircleOff, Plus } from "lucide-react";
 import { fork } from "radashi";
 import { useMemo, useState } from "react";

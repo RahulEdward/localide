@@ -4,34 +4,34 @@ import path from "node:path";
 import { QUEST_MANIFEST_FILE_NAME } from "../constants";
 import { type AppDir } from "../schemas/paths";
 import {
-  type QuestManifest,
-  QuestManifestSchema,
+  type MyBuilderManifest,
+  MyBuilderManifestSchema,
 } from "../schemas/quest-manifest";
 import { type ProjectSubdomain } from "../schemas/subdomains";
 import { type WorkspaceConfig } from "../types";
 import { absolutePathJoin } from "./absolute-path-join";
 import { createAppConfig } from "./app-config/create";
 
-export async function getProjectQuestManifest(
+export async function getProjectMyBuilderManifest(
   projectSubdomain: ProjectSubdomain,
   workspaceConfig: WorkspaceConfig,
-): Promise<QuestManifest | undefined> {
+): Promise<MyBuilderManifest | undefined> {
   const appConfig = createAppConfig({
     subdomain: projectSubdomain,
     workspaceConfig,
   });
 
-  return getQuestManifest(appConfig.appDir);
+  return getMyBuilderManifest(appConfig.appDir);
 }
 
-export async function getQuestManifest(
+export async function getMyBuilderManifest(
   appDir: AppDir,
-): Promise<QuestManifest | undefined> {
+): Promise<MyBuilderManifest | undefined> {
   const questConfigPath = absolutePathJoin(appDir, QUEST_MANIFEST_FILE_NAME);
 
   try {
     const configContent = await fs.readFile(questConfigPath, "utf8");
-    const parsed = QuestManifestSchema.safeParse(JSON.parse(configContent));
+    const parsed = MyBuilderManifestSchema.safeParse(JSON.parse(configContent));
     if (!parsed.success) {
       return undefined;
     }
@@ -41,10 +41,10 @@ export async function getQuestManifest(
   }
 }
 
-export async function updateQuestManifest(
+export async function updateMyBuilderManifest(
   projectSubdomain: ProjectSubdomain,
   workspaceConfig: WorkspaceConfig,
-  updates: Partial<QuestManifest>,
+  updates: Partial<MyBuilderManifest>,
 ): Promise<void> {
   const appConfig = createAppConfig({
     subdomain: projectSubdomain,
@@ -53,7 +53,7 @@ export async function updateQuestManifest(
 
   const questConfigPath = path.join(appConfig.appDir, QUEST_MANIFEST_FILE_NAME);
 
-  let existingConfig: QuestManifest = {
+  let existingConfig: MyBuilderManifest = {
     icon: {
       background: "#525252",
       lucide: "box",
@@ -62,7 +62,7 @@ export async function updateQuestManifest(
   };
 
   try {
-    const existing = await getQuestManifest(appConfig.appDir);
+    const existing = await getMyBuilderManifest(appConfig.appDir);
     if (existing) {
       existingConfig = existing;
     }
@@ -70,7 +70,7 @@ export async function updateQuestManifest(
     // File doesn't exist or is invalid, use default config
   }
 
-  const updatedConfig: QuestManifest = {
+  const updatedConfig: MyBuilderManifest = {
     ...existingConfig,
     ...updates,
     icon: updates.icon

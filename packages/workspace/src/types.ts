@@ -1,8 +1,8 @@
-import { type GetAIProviders } from "@quests/ai-gateway";
+import { type GetAIProviders } from "@mybuilder/ai-gateway";
 import {
   type CaptureEventFunction,
   type CaptureExceptionFunction,
-} from "@quests/shared";
+} from "@mybuilder/shared";
 
 import { type APP_STATUSES } from "./constants";
 import { type AbsolutePath, type WorkspaceDir } from "./schemas/paths";

@@ -1,7 +1,7 @@
-import { type AIGatewayProvider } from "@quests/ai-gateway";
+import { type AIGatewayProvider } from "@mybuilder/ai-gateway";
 import { sort } from "radashi";
 
-const UTM_SOURCE = "quests.dev";
+const UTM_SOURCE = "mybuilder.dev";
 export const RECOMMENDED_TAG = "Recommended";
 
 interface ProviderMetadata<T extends AIGatewayProvider.Type["type"]> {

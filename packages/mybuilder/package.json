@@ -1,7 +1,7 @@
 {
-  "name": "quests",
+  "name": "mybuilder",
   "version": "0.0.1-alpha.0",
-  "description": "Quests SDK",
+  "description": "MyBuilder SDK",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -9,12 +9,12 @@
   },
   "keywords": [],
   "author": {
-    "name": "Quests",
-    "email": "oss@quests.dev"
+    "name": "MyBuilder",
+    "email": "oss@mybuilder.dev"
   },
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/quests-org/quests.git"
+    "url": "git+https://github.com/mybuilder-org/mybuilder.git"
   }
 }
